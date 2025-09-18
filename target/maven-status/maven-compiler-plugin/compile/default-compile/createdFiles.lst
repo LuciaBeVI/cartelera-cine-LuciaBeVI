@@ -1,0 +1,10 @@
+com/tonolandia/demo/dto/PeliculaResponse.class
+com/tonolandia/demo/service/PeliculaService.class
+com/tonolandia/demo/dto/PeliculaRequest.class
+com/tonolandia/demo/mapper/PeliculaMapper.class
+com/tonolandia/demo/dto/PeliculaResponse$PeliculaResponseBuilder.class
+com/tonolandia/demo/domain/Pelicula$PeliculaBuilder.class
+com/tonolandia/demo/api/PeliculaController.class
+com/tonolandia/demo/domain/Pelicula.class
+com/tonolandia/demo/DemoApplication.class
+com/tonolandia/demo/mapper/PeliculaMapperImpl.class
